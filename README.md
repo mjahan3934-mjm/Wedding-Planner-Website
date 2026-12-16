@@ -102,6 +102,3 @@ Current versions of Chrome, Edge, Firefox and Safari. The login popup uses the H
 
 HTML5 · CSS3 (Grid, Flexbox, custom properties) · JavaScript (ES6+, Fetch API, `localStorage`, Web Crypto) · Google Fonts (Cormorant Garamond, Manrope) · VS Code
 
-## Author
-
-Add your name and course details here.
